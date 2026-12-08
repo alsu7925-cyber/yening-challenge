@@ -3141,7 +3141,7 @@ const FT_BLOGS = [
     hl: '#FBE3D4', hlSize: 19, boldColor: '#2C3A46', boldSize: 19,
     body: 16, sub: 30, subColor: '#2C3A46', h1: 24, text: '#2C3A46',
     quote: { bg: '#F2FBF7', bar: '#A9E0C9', color: '#2C3A46', size: 24 },
-    hr: '#D8EDE4', th: '#FBE3D4',
+    hr: '#F2C9B2', th: '#FBE3D4',
     tone: '합쇼체(~습니다) · 수치 강조',
     rules: ['본문 16px · 연살구 형광펜 #FBE3D4', '소제목 30px · 첫인사 없음', '금액·조건 기준일 문구 자동'],
     autoNote: true,
