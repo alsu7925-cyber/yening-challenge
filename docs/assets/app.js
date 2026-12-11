@@ -3106,7 +3106,8 @@ function mgSave(type, ext) {
    · 소제목 왼쪽 세로선은 실제 글에 없다(전 글 border-left 0건) → 넣지 않는다.
    · 첫인사는 예지브러리만(안녕하세요, 예브예요🤍). 나머지 블로그 글에는 없다 → 자동 삽입 안 함.
    · 마무리 끝인사(인용구 3줄)도 예지브러리만 자동 삽입. 나머지 6곳은 넣지 않는다(2026-11-20).
-   · 내몸데스크는 문서 확정값(포인트 #1F7A5C · 형광펜 #c2f4db · 표 #e5fcf0) 유지. */
+   · 내몸데스크는 문서 확정값(포인트 #1F7A5C · 형광펜 #C2F4DB) 유지.
+   · 표 머리글(th)·표 테두리·구분선(hr) 색은 2026-12-09 각 블로그 형광펜(hl) 톤으로 통일했다(세이브데스크 #FBE3D4/#F2C9B2 기준). */
 /* 블로그별 프리셋. 마무리 끝인사 자동 삽입은 예지브러리(closingQuote)만 쓴다 — 나머지 6곳은 넣지 않는다(2026-11-20 지시). */
 const FT_BLOGS = [
   {
@@ -3115,7 +3116,7 @@ const FT_BLOGS = [
     hl: '#FFD6E0', hlSize: 19, boldColor: '#000000', boldSize: 0,
     body: 16, sub: 30, subColor: '#000000', h1: 24, text: '#000000',
     quote: { bg: '#FFF8F6', bar: '#DFA2A5', color: '#000000', size: 24 },
-    hr: '#EFE2DA', th: '#FBEAEC',
+    hr: '#F3B8C8', th: '#FFD6E0',
     greet: '안녕하세요, **예브**예요🤍',
     tone: '담백한 해요체 · 인용구 훅 2줄',
     rules: ['본문 16px · 연핑크 형광펜 #FFD6E0', '소제목 30px · 첫인사 자동', '인용구 훅 · 형광펜 문장 19px'],
@@ -3130,7 +3131,7 @@ const FT_BLOGS = [
     hl: '#FFF1C2', hlSize: 19, boldColor: '#000000', boldSize: 0,
     body: 16, sub: 30, subColor: '#000000', h1: 24, text: '#000000',
     quote: { bg: '#F5F9FE', bar: '#9DBBE6', color: '#000000', size: 24 },
-    hr: '#DCE6F2', th: '#E8F0FB',
+    hr: '#EAD694', th: '#FFF1C2',
     tone: '담백한 해요체 · 스펙·요약 강조',
     rules: ['본문 16px · 연노랑 형광펜 #FFF1C2', '소제목 30px · 첫인사 없음', '핵심 스펙·한줄 요약 강조'],
     closing: ['📱 픽모아 한줄 정리', '고른 기준과 아쉬운 점까지 담았습니다. 픽모아였습니다 🛍️'],
@@ -3141,7 +3142,7 @@ const FT_BLOGS = [
     hl: '#FBE3D4', hlSize: 19, boldColor: '#2C3A46', boldSize: 19,
     body: 16, sub: 30, subColor: '#2C3A46', h1: 24, text: '#2C3A46',
     quote: { bg: '#F2FBF7', bar: '#A9E0C9', color: '#2C3A46', size: 24 },
-    hr: '#D8EDE4', th: '#E3F7EE',
+    hr: '#F2C9B2', th: '#FBE3D4',
     tone: '합쇼체(~습니다) · 수치 강조',
     rules: ['본문 16px · 연살구 형광펜 #FBE3D4', '소제목 30px · 첫인사 없음', '금액·조건 기준일 문구 자동'],
     autoNote: true,
@@ -3153,7 +3154,7 @@ const FT_BLOGS = [
     hl: '#EBF0FF', hlSize: 19, boldColor: '#0047FF', boldSize: 19, text: '#2C3A46',
     body: 16, sub: 30, subColor: '#2C3A46', h1: 24,
     quote: { bg: '#F8F5FD', bar: '#C9B8E8', color: '#000000', size: 24 },
-    hr: '#E4DBF2', th: '#F1EAFB',
+    hr: '#C7D5F7', th: '#EBF0FF',
     tone: '영·중·일 비교 · 한글 독음 병기',
     rules: ['본문 16px · 연하늘 형광펜 #EBF0FF', '소제목 30px · 강조 #0047FF', '3개국어 비교 표 · 독음 병기'],
     closing: ['🌏 워드데스크 정리', '뜻은 같아도 쓰임은 다릅니다. 워드데스크였습니다 🌏'],
@@ -3164,7 +3165,7 @@ const FT_BLOGS = [
     hl: '#C2F4DB', hlSize: 19, boldColor: '#1F7A5C', boldSize: 19,
     body: 16, sub: 30, subColor: '#1F7A5C', h1: 24,
     quote: { bg: '#F4FBF7', bar: '#A8E2C6', color: '#1F5A45', size: 24 },
-    hr: '#D9EDE3', th: '#e5fcf0',
+    hr: '#9ADDC0', th: '#C2F4DB',
     tone: '차분한 해요체 · 2,100~2,500자',
     rules: ['포인트 #1F7A5C · 형광펜 C2F4DB', '본문 16px · 소제목 30px · 강조 19px', '소제목당 형광펜 1개 · 강조와 동시 금지'],
     target: [2100, 2500],
@@ -3176,7 +3177,7 @@ const FT_BLOGS = [
     hl: '#FFE1E1', hlSize: 19, boldColor: '#1F3864', boldSize: 0,
     body: 16, sub: 30, subColor: '#1F3864', h1: 24,
     quote: { bg: '#F5F7FC', bar: '#B9C4DA', color: '#1F3864', size: 24 },
-    hr: '#DDE2EE', th: '#FFE9E6',
+    hr: '#F2BDBD', th: '#FFE1E1',
     tone: '레드/네이비 · 3분 브리핑',
     rules: ['본문 16px · 형광펜 #FFE1E1', '소제목 30px · 첫인사 없음', '3분 브리핑 요약 박스'],
     closing: ['⚾ 3분 브리핑', '핵심만 빠르게 정리했습니다. 스포브리핑이었습니다 ⚾'],
@@ -3187,9 +3188,9 @@ const FT_BLOGS = [
     hl: '#FFF3B0', hlSize: 19, boldColor: '#A9662F', boldSize: 0,
     body: 16, sub: 30, subColor: '#6B4A2F', h1: 24,
     quote: { bg: '#FFFBF2', bar: '#F0D399', color: '#6B4A2F', size: 24 },
-    hr: '#e0e0e0', hrMargin: 24, th: '#FFF7DC',
+    hr: '#EAD77F', hrMargin: 24, th: '#FFF3B0',
     tone: '다정한 해요체 · 신생아 육아 기록',
-    rules: ['본문 16px · 연노랑 형광펜 #FFF3B0', '소제목 30px · 첫인사 자동(찐찡맘만 굵게)', '회색 구분선 + 💛 찐찡맘 총평 마무리'],
+    rules: ['본문 16px · 연노랑 형광펜 #FFF3B0', '소제목 30px · 첫인사 자동(찐찡맘만 굵게)', '연노랑 구분선 + 💛 찐찡맘 총평 마무리'],
     greet: '안녕하세요, **찐찡맘**이에요:)',
     closing: ['💛 찐찡맘 총평', '오늘도 쭈니네 기록 보러 와주셔서 감사해요💛', '도움이 되셨다면 공감과 댓글 부탁드려요:)'],
     closingStyle: 'section',
